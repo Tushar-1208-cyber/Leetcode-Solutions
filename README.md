@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0455-assign-cookies](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tushar-1208-cyber/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
